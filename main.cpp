@@ -6,17 +6,22 @@ using namespace std;
 
 int main()
 {
-	std::string  s1 = "Hello";
-	std::string  s2("World");
 
-	std::string s3 = s1 + " " + s2;
+	//std::string  s1 = "Hello";
+	//std::string  s2("World");
 
-	cout << s3 << endl;
+	//std::string s3 = s1 + " " + s2;
 
-	String S1("Hello");
+	//cout << s3 << endl;
+
+	String S1 = "Hello";
+	String S2 = "World";
+	
+	String S3 = S1 + " " + S2;
+
+	cout << S3.GetPointer() << endl;
 
 
-	char Message[1024] = "Hello World";
 
 	return 0;
 }
