@@ -22,14 +22,34 @@ public:
 	}
 	
 	//copy constructor  (자기 형태를 복사, 기본은 안 만들어도 동작을 함)
-	//String(const String& Other)
-	//{
-	//	Length = Other.GetLength();
-	//	Data = new char[Other.GetLength() + 1];
-	//	CopyString(Other.GetPointer());
-	//}
+	String(const String& Other)
+	{
+		Length = Other.GetLength();
+		Data = new char[Other.GetLength() + 1];
+		CopyString(Other.GetPointer());
+	}
 
-	String(const String& Other) = delete;
+	//c++ 17
+	//String(const String& Other) = delete;
+
+	bool operator==(const String& Other)
+	{
+		if (Length != Other.GetLength())
+		{
+			return false;
+		}
+
+		for (int i = 0; i < Length; ++i)
+		{
+			if (Data[i] != Other.Data[i])
+			{
+				return false;
+			}
+		}
+
+		return true;
+
+	}
 
 
 	~String()

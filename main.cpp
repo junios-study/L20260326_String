@@ -15,11 +15,13 @@ int main()
 	//cout << s3 << endl;
 
 	String S1 = "Hello";
-	String S2 = "World";
-	
-	String S3 = S1 + " " + S2;
+	String S2 = "Hello";
 
-	cout << S3.GetPointer() << endl;
+	
+	//String S3 = S1 + " " + S2;
+	String S3(S1.operator+(" ").operator+(S2));
+
+	cout << (S1 == S2) << endl;
 
 
 
